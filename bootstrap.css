@@ -1,0 +1,35 @@
+.hero {
+  background: linear-gradient(90deg, #0b3954 0%, #1e6f9f 50%, #7fb3d5 100%);
+  color: #ffffff;
+}
+
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.btn-warning {
+  background-color: #ffcc00;
+  border-color: #ffcc00;
+  color: #111;
+}
+
+footer small {
+  opacity: 0.85;
+}
+
+@media (max-width: 767px) {
+  .card-img-top {
+    height: 180px;
+  }
+  .hero {
+    padding: 3rem 1rem;
+  }
+}
+
